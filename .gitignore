@@ -1,0 +1,77 @@
+# --- Секреты / локальная конфигурация ---
+.env
+.env.local
+.env.*.local
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Виртуальные окружения ---
+venv/
+.venv/
+env/
+ENV/
+.python-version
+
+# --- SQLite (БД бота) ---
+bot.db
+bot.db-journal
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# --- Логи ---
+*.log
+logs/
+
+# --- Тесты / покрытие ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# --- IDE / редакторы ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# --- ОС ---
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Claude Code / AI-ассистенты ---
+.claude/
+.claude-*
+CLAUDE.local.md
+.aider*
+.cursor/
+
+# --- matplotlib / артефакты статистики (если будут сохраняться локально) ---
+*.png.tmp
